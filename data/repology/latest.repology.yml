@@ -1,21 +1,14 @@
-- repo: scoop
-  subrepo: main
-  binname: dprint
+- repo: nix_stable_24_11
+  srcname: dprint
   visiblename: dprint
-  version: 0.65.0
+  version: 0.47.2
   origversion: null
-  status: newest
+  status: outdated
+  summary: Code formatting platform written in Rust
+  maintainers:
+    - khushraj.rathod@gmail.com
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q141620684
-  visiblename: dprint
-  version: 0.65.0
-  origversion: null
-  status: newest
-  summary: pluggable and configurable code formatting platform
-  licenses:
-    - MIT License
 - repo: nix_stable_25_05
   srcname: dprint
   visiblename: dprint
@@ -42,41 +35,6 @@
     - phanirithvij2000@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_26_05
-  srcname: dprint
-  visiblename: dprint
-  version: 0.61.1
-  origversion: null
-  status: outdated
-  summary: Code formatting platform written in Rust
-  maintainers:
-    - kachick1@gmail.com
-    - phanirithvij2000@gmail.com
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: dprint
-  visiblename: dprint
-  version: 0.64.3
-  origversion: null
-  status: outdated
-  summary: Code formatting platform written in Rust
-  maintainers:
-    - kachick1@gmail.com
-    - phanirithvij2000@gmail.com
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: dprint
-  binname: dprint
-  visiblename: dprint
-  version: 0.64.3
-  origversion: 0.64.3-1
-  status: outdated
-  summary: Pluggable and configurable code formatting platform
-  licenses:
-    - MIT
 - repo: arch
   subrepo: extra
   srcname: dprint
@@ -84,7 +42,18 @@
   visiblename: dprint
   version: 0.65.0
   origversion: 0.65.0-1
-  status: newest
+  status: outdated
+  summary: Pluggable and configurable code formatting platform
+  licenses:
+    - MIT
+- repo: arch_testing
+  subrepo: extra-testing
+  srcname: dprint
+  binname: dprint
+  visiblename: dprint
+  version: 0.66.0
+  origversion: 0.66.0-1
+  status: outdated
   summary: Pluggable and configurable code formatting platform
   licenses:
     - MIT
@@ -103,7 +72,7 @@
 - repo: homebrew
   srcname: dprint
   visiblename: dprint
-  version: 0.65.0
+  version: 0.66.1
   origversion: null
   status: newest
   summary: Pluggable and configurable code formatting platform written in Rust
@@ -145,8 +114,8 @@
   srcname: dprint
   binname: dprint
   visiblename: dprint
-  version: 0.64.3
-  origversion: 0.64.3-1
+  version: 0.65.0
+  origversion: 0.65.0-1
   status: outdated
   summary: Pluggable and configurable code formatting platform
   licenses:
@@ -158,7 +127,7 @@
   visiblename: dprint
   version: 0.65.0
   origversion: 0.65.0-1
-  status: newest
+  status: outdated
   summary: Pluggable and configurable code formatting platform
   licenses:
     - MIT
@@ -173,14 +142,45 @@
     - khushraj.rathod@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_11
+- repo: nix_stable_26_05
   srcname: dprint
   visiblename: dprint
-  version: 0.47.2
+  version: 0.61.1
   origversion: null
   status: outdated
   summary: Code formatting platform written in Rust
   maintainers:
-    - khushraj.rathod@gmail.com
+    - kachick1@gmail.com
+    - phanirithvij2000@gmail.com
   licenses:
     - MIT
+- repo: nix_unstable
+  srcname: dprint
+  visiblename: dprint
+  version: 0.65.0
+  origversion: null
+  status: outdated
+  summary: Code formatting platform written in Rust
+  maintainers:
+    - kachick1@gmail.com
+    - phanirithvij2000@gmail.com
+  licenses:
+    - MIT
+- repo: scoop
+  subrepo: main
+  binname: dprint
+  visiblename: dprint
+  version: 0.66.1
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: wikidata
+  srcname: Q141620684
+  visiblename: dprint
+  version: 0.66.1
+  origversion: null
+  status: newest
+  summary: pluggable and configurable code formatting platform
+  licenses:
+    - MIT License
