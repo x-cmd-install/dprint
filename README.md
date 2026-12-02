@@ -14,14 +14,14 @@ x install dprint
 
 ## Code insight
 
-Total: **107,289** lines of code across **250** files in the top 5 languages.
+Total: **115,400** lines of code across **261** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 99,563 | 5,533 | 9,099 | 203 |
-| TypeScript | 3,160 | 327 | 346 | 28 |
+| Rust | 107,651 | 5,743 | 9,618 | 214 |
+| TypeScript | 3,173 | 327 | 348 | 28 |
 | Sass | 1,529 | 54 | 70 | 2 |
-| JavaScript | 1,220 | 202 | 124 | 12 |
+| JavaScript | 1,224 | 202 | 124 | 12 |
 | Tsx | 577 | 18 | 70 | 5 |
 
 ## OpenSSF Scorecard
@@ -42,55 +42,65 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `0.65.0` (2026-11-16)
-- **Last commit**: 2026-11-30
+- **Latest**: `0.66.1` (2026-12-01)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 4,152 · **Forks**: 125 · **Open issues**: 584 · **Contributors**: 75
+- **Stars**: 4,152 · **Forks**: 125 · **Open issues**: 584 · **Contributors**: 77
 
 ## Totals (cumulative)
 
-- **Releases**: 161 · **Merged PRs**: 676 · **Open PRs**: 9 · **Closed issues**: 558 · **Open issues**: 26 · **Commits**: 1569
+- **Releases**: 163 · **Merged PRs**: 709 · **Open PRs**: 5 · **Closed issues**: 560 · **Open issues**: 24 · **Commits**: 1604
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 60 | 6 | 3 | 0 | 0 |
-| last60d | 2026-10-01 | 12 | 166 | 6 | 17 | 5 | 0 |
-| 90d | 2026-09-01 | 17 | 203 | 7 | 19 | 5 | 0 |
-| last180d | 2026-06-03 | 23 | 286 | 7 | 29 | 5 | 0 |
-| 360d | 2025-12-05 | 30 | 345 | 7 | 59 | 6 | 0 |
-| last720d | 2024-12-10 | 36 | 378 | 7 | 105 | 13 | 419 |
+| 30d | 2026-11-02 | 3 | 87 | 2 | 2 | 0 | 71 |
+| last60d | 2026-10-03 | 13 | 187 | 2 | 16 | 4 | 199 |
+| 90d | 2026-09-03 | 19 | 232 | 3 | 19 | 4 | 247 |
+| last180d | 2026-06-05 | 25 | 319 | 3 | 30 | 4 | 348 |
+| 360d | 2025-12-07 | 32 | 376 | 3 | 56 | 5 | 411 |
+| last720d | 2024-12-12 | 38 | 410 | 3 | 106 | 12 | 454 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dprint-aarch64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-apple-darwin.zip) | 10.8 MiB | `native/darwin/arm64` |
-| [dprint-aarch64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-linux-android.zip) | 11.3 MiB | `native/linux/arm64` |
-| [dprint-aarch64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-pc-windows-msvc.zip) | 9.6 MiB | `native/win/arm64` |
-| [dprint-aarch64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-unknown-freebsd.zip) | 11.9 MiB | `other` |
-| [dprint-aarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-unknown-linux-gnu.zip) | 9.7 MiB | `native/linux/arm64/glibc` |
-| [dprint-aarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-aarch64-unknown-linux-musl.zip) | 12.1 MiB | `native/linux/arm64/musl` |
-| [dprint-loongarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-loongarch64-unknown-linux-gnu.zip) | 11.5 MiB | `other` |
-| [dprint-loongarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-loongarch64-unknown-linux-musl.zip) | 11.5 MiB | `other` |
-| [dprint-powerpc64le-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-powerpc64le-unknown-linux-gnu.zip) | 13.3 MiB | `other` |
-| [dprint-powerpc64le-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-powerpc64le-unknown-linux-musl.zip) | 13.2 MiB | `other` |
-| [dprint-riscv64gc-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-riscv64gc-unknown-linux-gnu.zip) | 12.5 MiB | `native/linux/riscv64/glibc` |
-| [dprint-riscv64gc-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-riscv64gc-unknown-linux-musl.zip) | 12.5 MiB | `native/linux/riscv64/musl` |
-| [dprint-s390x-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-s390x-unknown-linux-gnu.zip) | 12.3 MiB | `other` |
-| [dprint-x86_64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-apple-darwin.zip) | 11.8 MiB | `native/darwin/x64` |
-| [dprint-x86_64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-linux-android.zip) | 12.4 MiB | `native/linux/x64` |
-| [dprint-x86_64-pc-windows-msvc-installer.exe](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-pc-windows-msvc-installer.exe) | 11.2 MiB | `native/win/x64` |
-| [dprint-x86_64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-pc-windows-msvc.zip) | 10.8 MiB | `native/win/x64` |
-| [dprint-x86_64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-unknown-freebsd.zip) | 13.0 MiB | `other` |
-| [dprint-x86_64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-unknown-linux-gnu.zip) | 10.9 MiB | `native/linux/x64/glibc` |
-| [dprint-x86_64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-unknown-linux-musl.zip) | 13.1 MiB | `native/linux/x64/musl` |
-| [packslip.sigstore.json](https://github.com/dprint/dprint/releases/download/0.65.0/packslip.sigstore.json) | 28.3 KiB | `other` |
-| [SHASUMS256.txt](https://github.com/dprint/dprint/releases/download/0.65.0/SHASUMS256.txt) | 2.0 KiB | `other` |
+| [dprint-aarch64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-apple-darwin.zip) | 11.0 MiB | `native/darwin/arm64` |
+| [dprint-aarch64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-linux-android.zip) | 11.5 MiB | `native/linux/arm64` |
+| [dprint-aarch64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-pc-windows-msvc.zip) | 9.8 MiB | `native/win/arm64` |
+| [dprint-aarch64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-unknown-freebsd.zip) | 12.1 MiB | `other` |
+| [dprint-aarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-unknown-linux-gnu.zip) | 9.9 MiB | `native/linux/arm64/glibc` |
+| [dprint-aarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-unknown-linux-musl.zip) | 12.4 MiB | `native/linux/arm64/musl` |
+| [dprint-loongarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-loongarch64-unknown-linux-gnu.zip) | 11.8 MiB | `other` |
+| [dprint-loongarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-loongarch64-unknown-linux-musl.zip) | 11.8 MiB | `other` |
+| [dprint-powerpc64le-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-powerpc64le-unknown-linux-gnu.zip) | 13.6 MiB | `other` |
+| [dprint-powerpc64le-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-powerpc64le-unknown-linux-musl.zip) | 13.5 MiB | `other` |
+| [dprint-riscv64gc-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-riscv64gc-unknown-linux-gnu.zip) | 12.8 MiB | `native/linux/riscv64/glibc` |
+| [dprint-riscv64gc-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-riscv64gc-unknown-linux-musl.zip) | 12.8 MiB | `native/linux/riscv64/musl` |
+| [dprint-s390x-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-s390x-unknown-linux-gnu.zip) | 12.6 MiB | `other` |
+| [dprint-x86_64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-apple-darwin.zip) | 12.0 MiB | `native/darwin/x64` |
+| [dprint-x86_64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-linux-android.zip) | 12.7 MiB | `native/linux/x64` |
+| [dprint-x86_64-pc-windows-msvc-installer.exe](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-pc-windows-msvc-installer.exe) | 11.4 MiB | `native/win/x64` |
+| [dprint-x86_64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-pc-windows-msvc.zip) | 11.0 MiB | `native/win/x64` |
+| [dprint-x86_64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-unknown-freebsd.zip) | 13.3 MiB | `other` |
+| [dprint-x86_64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-unknown-linux-gnu.zip) | 11.1 MiB | `native/linux/x64/glibc` |
+| [dprint-x86_64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-unknown-linux-musl.zip) | 13.4 MiB | `native/linux/x64/musl` |
+| [packslip.sigstore.json](https://github.com/dprint/dprint/releases/download/0.66.1/packslip.sigstore.json) | 28.4 KiB | `other` |
+| [SHASUMS256.txt](https://github.com/dprint/dprint/releases/download/0.66.1/SHASUMS256.txt) | 2.0 KiB | `other` |
+
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/dprint). **3** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.65.0` | ⚠️ outdated |
+| Homebrew | `0.66.1` | ✅ latest |
+| Nix unstable | `0.65.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -101,4 +111,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:32:24Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:40:39Z._
