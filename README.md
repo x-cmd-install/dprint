@@ -14,12 +14,12 @@ x install dprint
 
 ## Code insight
 
-Total: **115,400** lines of code across **261** files in the top 5 languages.
+Total: **115,938** lines of code across **261** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 107,651 | 5,743 | 9,618 | 214 |
-| TypeScript | 3,173 | 327 | 348 | 28 |
+| Rust | 108,184 | 5,758 | 9,674 | 214 |
+| TypeScript | 3,177 | 327 | 348 | 28 |
 | Sass | 1,529 | 54 | 70 | 2 |
 | JavaScript | 1,224 | 202 | 124 | 12 |
 | Tsx | 577 | 18 | 70 | 5 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.66.1` (2026-12-01)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 22
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 709 · **Open PRs**: 5 · **Closed issues**: 560 · **Open issues**: 24 · **Commits**: 1604
+- **Releases**: 163 · **Merged PRs**: 715 · **Open PRs**: 6 · **Closed issues**: 560 · **Open issues**: 24 · **Commits**: 1610
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 3 | 87 | 2 | 2 | 0 | 71 |
-| last60d | 2026-10-03 | 13 | 187 | 2 | 16 | 4 | 199 |
-| 90d | 2026-09-03 | 19 | 232 | 3 | 19 | 4 | 247 |
-| last180d | 2026-06-05 | 25 | 319 | 3 | 30 | 4 | 348 |
-| 360d | 2025-12-07 | 32 | 376 | 3 | 56 | 5 | 411 |
-| last720d | 2024-12-12 | 38 | 410 | 3 | 106 | 12 | 454 |
+| 30d | 2026-11-04 | 3 | 89 | 2 | 1 | 0 | 77 |
+| last60d | 2026-10-05 | 11 | 191 | 3 | 16 | 4 | 205 |
+| 90d | 2026-09-05 | 18 | 235 | 3 | 19 | 4 | 253 |
+| last180d | 2026-06-07 | 25 | 325 | 4 | 30 | 4 | 354 |
+| 360d | 2025-12-09 | 32 | 382 | 4 | 56 | 5 | 417 |
+| last720d | 2024-12-14 | 38 | 416 | 4 | 106 | 11 | 459 |
 
 ## Release assets
 
@@ -92,16 +92,6 @@ Lowest-scoring checks:
 | [packslip.sigstore.json](https://github.com/dprint/dprint/releases/download/0.66.1/packslip.sigstore.json) | 28.4 KiB | `other` |
 | [SHASUMS256.txt](https://github.com/dprint/dprint/releases/download/0.66.1/SHASUMS256.txt) | 2.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/dprint). **3** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.65.0` | ⚠️ outdated |
-| Homebrew | `0.66.1` | ✅ latest |
-| Nix unstable | `0.65.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dprint` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:40:39Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:24:34Z._
