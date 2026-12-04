@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11566374,
       "digest": "sha256:7e63bdaab0aca2e806351301a838e7207b45f7466588aa0568ddd3609c6f4564",
-      "download_count": 127,
+      "download_count": 354,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-apple-darwin.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12104576,
       "digest": "sha256:c2fffb9d86b3d47a797a276229aa42cf8bd28cb7b79d141046f8a97c0091547b",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-linux-android.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10256437,
       "digest": "sha256:c79cd2d8a9e4585af27d02bc3e8c5ef12346ba6b0af7ddc1cf9750fedf31d9fb",
-      "download_count": 42,
+      "download_count": 55,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 12734261,
       "digest": "sha256:05abf8d776f2b2296b52a63bcf6dfc301b3d5aa65d9b72bf9258a54bfec91b42",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-unknown-freebsd.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10356105,
       "digest": "sha256:eebbf3192819e8b35c1930ac0ce38f807960e25506984334a154fd5a3dfdcd99",
-      "download_count": 312,
+      "download_count": 560,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-unknown-linux-gnu.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 12976358,
       "digest": "sha256:2f1178a8448b605736a105fabd7025421f6ddebe7096643502bf3fddaa7e2c8e",
-      "download_count": 44,
+      "download_count": 90,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-aarch64-unknown-linux-musl.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12366452,
       "digest": "sha256:66f002cebfb500fb70e86bf84d1bd8bbb271b76a5d72b4d57f1e46d6c3b22b92",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-loongarch64-unknown-linux-gnu.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 12366655,
       "digest": "sha256:26ae07290b6341d3583eb740b4e056247200a3edfa743216adbe9f3e2858e345",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-loongarch64-unknown-linux-musl.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 14272944,
       "digest": "sha256:c4be8f005ab28831f2011ecb2776878f853114b1231ae41c64a226168e3fa56d",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-powerpc64le-unknown-linux-gnu.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 13399272,
       "digest": "sha256:fb6784920149262a6e432a4ce95f05f94f0954b44bc9d064657952956469fe9f",
-      "download_count": 12,
+      "download_count": 20,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-riscv64gc-unknown-linux-gnu.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 13382453,
       "digest": "sha256:feacefc224f614db4e510f0ce4c21de46bc45982701245bec9690aba288d4ad1",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-riscv64gc-unknown-linux-musl.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 13189153,
       "digest": "sha256:440e4f89151ff8900aad15067226b862c3342381815a7195ae0d4a4eb96dfd90",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-s390x-unknown-linux-gnu.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 12612474,
       "digest": "sha256:94084918b1b311458cc2b414409bead9969a90aff83926ca664cf88b81bd30db",
-      "download_count": 62,
+      "download_count": 117,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-apple-darwin.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 13268988,
       "digest": "sha256:0d6e7f4266ad2ab3642dc95e80e4ecd3ea91424e12972365005654bcd8cb1e96",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-linux-android.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 11939861,
       "digest": "sha256:e06d771dd8fbaec2b796a38087742a1e69b8f53685cd9a62783e2c499939719e",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-pc-windows-msvc-installer.exe"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 11509119,
       "digest": "sha256:366bfe1bf8f85c75ca91c5cb20e13394e0b4be8cbb87999258b3aa49f0ce7545",
-      "download_count": 227,
+      "download_count": 382,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-pc-windows-msvc.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 13926600,
       "digest": "sha256:9e37f395654d05e62a86cceed6dde7f652dff028b56470efd0561e07c28c5db9",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-unknown-freebsd.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 11685949,
       "digest": "sha256:6cdca80d5a49a2782c08200a74bdb95579140365fef24dd7c48242d31c3d2991",
-      "download_count": 2783,
+      "download_count": 6251,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-unknown-linux-gnu.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 14066541,
       "digest": "sha256:ef4015037160f1137120eb2e10f89350803bbf55dd055e3922a64762efb10d39",
-      "download_count": 74,
+      "download_count": 218,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:28Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-unknown-linux-musl.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 29101,
       "digest": "sha256:409fbb92a9e3f9481a2d309e197db268ef40fe255bb83869529dc47854b5ef9b",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:27Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/packslip.sigstore.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 2038,
       "digest": "sha256:c4a06f94f894d9f2e32a68e92da67b05a8bd574fa02e45c5a4a7ea083886269c",
-      "download_count": 89,
+      "download_count": 125,
       "created_at": "2026-12-01T17:51:27Z",
       "updated_at": "2026-12-01T17:51:27Z",
       "browser_download_url": "https://github.com/dprint/dprint/releases/download/0.66.1/SHASUMS256.txt"
