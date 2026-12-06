@@ -14,11 +14,11 @@ x install dprint
 
 ## Code insight
 
-Total: **116,453** lines of code across **263** files in the top 5 languages.
+Total: **116,564** lines of code across **263** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 108,699 | 5,790 | 9,716 | 216 |
+| Rust | 108,810 | 5,800 | 9,728 | 216 |
 | TypeScript | 3,177 | 327 | 348 | 28 |
 | Sass | 1,529 | 54 | 70 | 2 |
 | JavaScript | 1,224 | 202 | 124 | 12 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.66.1` (2026-12-01)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 4,153 · **Forks**: 125 · **Open issues**: 584 · **Contributors**: 77
+- **Stars**: 4,154 · **Forks**: 125 · **Open issues**: 584 · **Contributors**: 77
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 724 · **Open PRs**: 6 · **Closed issues**: 560 · **Open issues**: 24 · **Commits**: 1619
+- **Releases**: 163 · **Merged PRs**: 728 · **Open PRs**: 22 · **Closed issues**: 560 · **Open issues**: 24 · **Commits**: 1623
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 82 | 2 | 1 | 0 | 86 |
-| last60d | 2026-10-06 | 11 | 199 | 3 | 16 | 4 | 214 |
-| 90d | 2026-09-06 | 15 | 243 | 3 | 19 | 4 | 262 |
-| last180d | 2026-06-08 | 25 | 331 | 4 | 30 | 4 | 363 |
-| 360d | 2025-12-10 | 32 | 391 | 4 | 56 | 5 | 426 |
-| last720d | 2024-12-15 | 38 | 425 | 4 | 106 | 11 | 468 |
+| 30d | 2026-11-06 | 3 | 80 | 18 | 1 | 0 | 81 |
+| last60d | 2026-10-07 | 11 | 200 | 19 | 14 | 4 | 172 |
+| 90d | 2026-09-07 | 15 | 246 | 19 | 19 | 4 | 261 |
+| last180d | 2026-06-09 | 25 | 335 | 20 | 30 | 4 | 367 |
+| 360d | 2025-12-11 | 32 | 395 | 20 | 56 | 5 | 427 |
+| last720d | 2024-12-16 | 38 | 429 | 20 | 106 | 11 | 472 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:45:12Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:25:10Z._
