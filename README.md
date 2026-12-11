@@ -14,14 +14,14 @@ x install dprint
 
 ## Code insight
 
-Total: **117,605** lines of code across **264** files in the top 5 languages.
+Total: **118,873** lines of code across **267** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 109,692 | 5,880 | 9,808 | 216 |
-| TypeScript | 3,195 | 327 | 348 | 28 |
+| Rust | 110,605 | 5,937 | 9,867 | 216 |
+| TypeScript | 3,459 | 378 | 371 | 30 |
 | Sass | 1,529 | 54 | 70 | 2 |
-| JavaScript | 1,350 | 202 | 147 | 13 |
+| JavaScript | 1,440 | 238 | 155 | 14 |
 | Tsx | 577 | 18 | 70 | 5 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,157 · **Forks**: 126 · **Open issues**: 584 · **Contributors**: 78
+- **Stars**: 4,158 · **Forks**: 126 · **Open issues**: 584 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 165 · **Merged PRs**: 778 · **Open PRs**: 9 · **Closed issues**: 560 · **Open issues**: 24 · **Commits**: 1675
+- **Releases**: 165 · **Merged PRs**: 791 · **Open PRs**: 5 · **Closed issues**: 562 · **Open issues**: 22 · **Commits**: 1688
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 125 | 5 | 0 | 0 | 133 |
-| last60d | 2026-10-11 | 11 | 212 | 6 | 11 | 3 | 224 |
-| 90d | 2026-09-11 | 17 | 292 | 6 | 18 | 4 | 313 |
-| last180d | 2026-06-13 | 27 | 385 | 7 | 30 | 4 | 419 |
-| 360d | 2025-12-15 | 34 | 444 | 7 | 55 | 5 | 479 |
-| last720d | 2024-12-20 | 40 | 479 | 7 | 105 | 11 | 524 |
+| 30d | 2026-11-11 | 5 | 138 | 1 | 0 | 0 | 146 |
+| last60d | 2026-10-12 | 9 | 224 | 2 | 11 | 3 | 237 |
+| 90d | 2026-09-12 | 17 | 305 | 2 | 18 | 4 | 326 |
+| last180d | 2026-06-14 | 27 | 398 | 3 | 30 | 4 | 432 |
+| 360d | 2025-12-16 | 34 | 455 | 3 | 55 | 5 | 492 |
+| last720d | 2024-12-21 | 40 | 491 | 3 | 105 | 11 | 537 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:36:05Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:10Z._
