@@ -14,14 +14,14 @@ x install dprint
 
 ## 代码洞察
 
-合计: **118,914** 行代码（覆盖前 5 种语言、共 **267** 个文件）。
+合计: **119,360** 行代码（覆盖前 5 种语言、共 **267** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 110,638 | 5,938 | 9,869 | 216 |
-| TypeScript | 3,465 | 380 | 371 | 30 |
+| Rust | 111,027 | 5,957 | 9,886 | 216 |
+| TypeScript | 3,475 | 382 | 371 | 30 |
 | Sass | 1,529 | 54 | 70 | 2 |
-| JavaScript | 1,440 | 238 | 155 | 14 |
+| JavaScript | 1,487 | 246 | 161 | 14 |
 | Tsx | 577 | 18 | 70 | 5 |
 
 ## OpenSSF Scorecard 评分
@@ -42,55 +42,55 @@ x install dprint
 
 ## 发布
 
-- **最新版本**: `0.66.3` (2026-12-08)
-- **最近提交**: 2026-12-12
+- **最新版本**: `0.67.1` (2026-12-12)
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 4,159 · **Fork**: 126 · **开放 issue**: 584 · **贡献者**: 79
+- **Star**: 4,161 · **Fork**: 126 · **开放 issue**: 585 · **贡献者**: 79
 
 ## 累计统计
 
-- **发布数**: 165 · **已合并 PR**: 794 · **开放 PR**: 6 · **已关闭 issue**: 564 · **开放 issue**: 20 · **提交数**: 1691
+- **发布数**: 167 · **已合并 PR**: 799 · **开放 PR**: 3 · **已关闭 issue**: 569 · **开放 issue**: 16 · **提交数**: 1698
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 141 | 2 | 0 | 0 | 149 |
-| last60d | 2026-10-13 | 9 | 226 | 3 | 11 | 3 | 240 |
-| 90d | 2026-09-13 | 17 | 308 | 3 | 18 | 4 | 329 |
-| last180d | 2026-06-15 | 27 | 401 | 4 | 30 | 4 | 435 |
-| 360d | 2025-12-17 | 34 | 457 | 4 | 55 | 5 | 495 |
-| last720d | 2024-12-22 | 39 | 494 | 4 | 106 | 10 | 538 |
+| 30d | 2026-11-13 | 7 | 146 | 1 | 0 | 1 | 150 |
+| last60d | 2026-10-14 | 11 | 231 | 2 | 12 | 3 | 214 |
+| 90d | 2026-09-14 | 19 | 312 | 2 | 19 | 4 | 335 |
+| last180d | 2026-06-16 | 29 | 405 | 3 | 31 | 4 | 409 |
+| 360d | 2025-12-18 | 36 | 462 | 3 | 56 | 5 | 502 |
+| last720d | 2024-12-23 | 41 | 499 | 3 | 109 | 8 | 545 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dprint-aarch64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-apple-darwin.zip) | 11.1 MiB | `native/darwin/arm64` |
-| [dprint-aarch64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-linux-android.zip) | 11.7 MiB | `native/linux/arm64` |
-| [dprint-aarch64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-pc-windows-msvc.zip) | 9.9 MiB | `native/win/arm64` |
-| [dprint-aarch64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-unknown-freebsd.zip) | 12.2 MiB | `other` |
-| [dprint-aarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-unknown-linux-gnu.zip) | 10.0 MiB | `native/linux/arm64/glibc` |
-| [dprint-aarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-aarch64-unknown-linux-musl.zip) | 12.5 MiB | `native/linux/arm64/musl` |
-| [dprint-loongarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-loongarch64-unknown-linux-gnu.zip) | 11.9 MiB | `other` |
-| [dprint-loongarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-loongarch64-unknown-linux-musl.zip) | 11.9 MiB | `other` |
-| [dprint-powerpc64le-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-powerpc64le-unknown-linux-gnu.zip) | 13.7 MiB | `other` |
-| [dprint-powerpc64le-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-powerpc64le-unknown-linux-musl.zip) | 13.6 MiB | `other` |
-| [dprint-riscv64gc-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-riscv64gc-unknown-linux-gnu.zip) | 12.9 MiB | `native/linux/riscv64/glibc` |
-| [dprint-riscv64gc-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-riscv64gc-unknown-linux-musl.zip) | 12.9 MiB | `native/linux/riscv64/musl` |
-| [dprint-s390x-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-s390x-unknown-linux-gnu.zip) | 12.6 MiB | `other` |
-| [dprint-x86_64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-apple-darwin.zip) | 12.2 MiB | `native/darwin/x64` |
-| [dprint-x86_64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-linux-android.zip) | 12.8 MiB | `native/linux/x64` |
-| [dprint-x86_64-pc-windows-msvc-installer.exe](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-pc-windows-msvc-installer.exe) | 11.6 MiB | `native/win/x64` |
-| [dprint-x86_64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-pc-windows-msvc.zip) | 11.2 MiB | `native/win/x64` |
-| [dprint-x86_64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-unknown-freebsd.zip) | 13.4 MiB | `other` |
-| [dprint-x86_64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-unknown-linux-gnu.zip) | 11.3 MiB | `native/linux/x64/glibc` |
-| [dprint-x86_64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.66.3/dprint-x86_64-unknown-linux-musl.zip) | 13.5 MiB | `native/linux/x64/musl` |
-| [packslip.sigstore.json](https://github.com/dprint/dprint/releases/download/0.66.3/packslip.sigstore.json) | 28.2 KiB | `other` |
-| [SHASUMS256.txt](https://github.com/dprint/dprint/releases/download/0.66.3/SHASUMS256.txt) | 2.0 KiB | `other` |
+| [dprint-aarch64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-apple-darwin.zip) | 11.2 MiB | `native/darwin/arm64` |
+| [dprint-aarch64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-linux-android.zip) | 11.7 MiB | `native/linux/arm64` |
+| [dprint-aarch64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-pc-windows-msvc.zip) | 10.0 MiB | `native/win/arm64` |
+| [dprint-aarch64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-freebsd.zip) | 12.3 MiB | `other` |
+| [dprint-aarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-linux-gnu.zip) | 10.1 MiB | `native/linux/arm64/glibc` |
+| [dprint-aarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-linux-musl.zip) | 12.5 MiB | `native/linux/arm64/musl` |
+| [dprint-loongarch64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-loongarch64-unknown-linux-gnu.zip) | 11.9 MiB | `other` |
+| [dprint-loongarch64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-loongarch64-unknown-linux-musl.zip) | 11.9 MiB | `other` |
+| [dprint-powerpc64le-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-powerpc64le-unknown-linux-gnu.zip) | 13.7 MiB | `other` |
+| [dprint-powerpc64le-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-powerpc64le-unknown-linux-musl.zip) | 13.7 MiB | `other` |
+| [dprint-riscv64gc-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-riscv64gc-unknown-linux-gnu.zip) | 12.9 MiB | `native/linux/riscv64/glibc` |
+| [dprint-riscv64gc-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-riscv64gc-unknown-linux-musl.zip) | 12.9 MiB | `native/linux/riscv64/musl` |
+| [dprint-s390x-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-s390x-unknown-linux-gnu.zip) | 12.7 MiB | `other` |
+| [dprint-x86_64-apple-darwin.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-apple-darwin.zip) | 12.2 MiB | `native/darwin/x64` |
+| [dprint-x86_64-linux-android.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-linux-android.zip) | 12.8 MiB | `native/linux/x64` |
+| [dprint-x86_64-pc-windows-msvc-installer.exe](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc-installer.exe) | 11.7 MiB | `native/win/x64` |
+| [dprint-x86_64-pc-windows-msvc.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc.zip) | 11.2 MiB | `native/win/x64` |
+| [dprint-x86_64-unknown-freebsd.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-freebsd.zip) | 13.4 MiB | `other` |
+| [dprint-x86_64-unknown-linux-gnu.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-gnu.zip) | 11.4 MiB | `native/linux/x64/glibc` |
+| [dprint-x86_64-unknown-linux-musl.zip](https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-musl.zip) | 13.6 MiB | `native/linux/x64/musl` |
+| [packslip.sigstore.json](https://github.com/dprint/dprint/releases/download/0.67.1/packslip.sigstore.json) | 28.0 KiB | `other` |
+| [SHASUMS256.txt](https://github.com/dprint/dprint/releases/download/0.67.1/SHASUMS256.txt) | 2.0 KiB | `other` |
 
 ## 改进这些数据
 
@@ -101,4 +101,4 @@ dprint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:48:03Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:15:35Z._
