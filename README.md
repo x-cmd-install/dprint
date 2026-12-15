@@ -14,11 +14,11 @@ x install dprint
 
 ## Code insight
 
-Total: **119,360** lines of code across **267** files in the top 5 languages.
+Total: **119,451** lines of code across **267** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 111,027 | 5,957 | 9,886 | 216 |
+| Rust | 111,119 | 5,964 | 9,895 | 216 |
 | TypeScript | 3,475 | 382 | 371 | 30 |
 | Sass | 1,529 | 54 | 70 | 2 |
 | JavaScript | 1,487 | 246 | 161 | 14 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.67.1` (2026-12-12)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 22
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 167 · **Merged PRs**: 799 · **Open PRs**: 6 · **Closed issues**: 569 · **Open issues**: 17 · **Commits**: 1698
+- **Releases**: 167 · **Merged PRs**: 801 · **Open PRs**: 4 · **Closed issues**: 569 · **Open issues**: 17 · **Commits**: 1700
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 7 | 146 | 4 | 0 | 2 | 150 |
-| last60d | 2026-10-15 | 11 | 231 | 5 | 11 | 4 | 214 |
-| 90d | 2026-09-15 | 19 | 312 | 5 | 19 | 5 | 335 |
-| last180d | 2026-06-17 | 29 | 405 | 6 | 31 | 5 | 409 |
-| 360d | 2025-12-19 | 36 | 462 | 6 | 56 | 6 | 502 |
-| last720d | 2024-12-24 | 41 | 499 | 6 | 109 | 9 | 545 |
+| 30d | 2026-11-15 | 7 | 148 | 2 | 0 | 2 | 152 |
+| last60d | 2026-10-16 | 11 | 233 | 3 | 11 | 4 | 216 |
+| 90d | 2026-09-16 | 19 | 314 | 3 | 19 | 5 | 337 |
+| last180d | 2026-06-18 | 29 | 407 | 4 | 31 | 5 | 411 |
+| 360d | 2025-12-20 | 36 | 464 | 4 | 55 | 6 | 504 |
+| last720d | 2024-12-25 | 41 | 501 | 4 | 109 | 9 | 547 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:04:05Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:36:26Z._
