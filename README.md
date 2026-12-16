@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 7 | 148 | 2 | 0 | 2 | 152 |
-| last60d | 2026-10-16 | 11 | 233 | 3 | 11 | 4 | 216 |
-| 90d | 2026-09-16 | 19 | 314 | 3 | 19 | 5 | 337 |
-| last180d | 2026-06-18 | 29 | 407 | 4 | 31 | 5 | 411 |
-| 360d | 2025-12-20 | 36 | 464 | 4 | 55 | 6 | 504 |
-| last720d | 2024-12-25 | 41 | 501 | 4 | 109 | 9 | 547 |
+| 30d | 2026-11-16 | 7 | 146 | 2 | 0 | 2 | 152 |
+| last60d | 2026-10-17 | 11 | 225 | 3 | 11 | 4 | 216 |
+| 90d | 2026-09-17 | 19 | 314 | 3 | 19 | 5 | 337 |
+| last180d | 2026-06-19 | 29 | 400 | 4 | 31 | 5 | 411 |
+| 360d | 2025-12-21 | 36 | 464 | 4 | 55 | 6 | 504 |
+| last720d | 2024-12-26 | 41 | 501 | 4 | 109 | 9 | 547 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:36:26Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:54:33Z._
