@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,167 · **Forks**: 126 · **Open issues**: 586 · **Contributors**: 79
+- **Stars**: 4,170 · **Forks**: 126 · **Open issues**: 587 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 167 · **Merged PRs**: 801 · **Open PRs**: 4 · **Closed issues**: 569 · **Open issues**: 17 · **Commits**: 1700
+- **Releases**: 167 · **Merged PRs**: 801 · **Open PRs**: 4 · **Closed issues**: 569 · **Open issues**: 18 · **Commits**: 1700
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 6 | 146 | 2 | 0 | 2 | 152 |
-| last60d | 2026-10-21 | 9 | 207 | 3 | 10 | 3 | 216 |
-| 90d | 2026-09-21 | 19 | 314 | 3 | 19 | 5 | 337 |
-| last180d | 2026-06-23 | 29 | 375 | 4 | 30 | 5 | 411 |
-| 360d | 2025-12-25 | 36 | 464 | 4 | 55 | 6 | 504 |
-| last720d | 2024-12-30 | 41 | 501 | 4 | 109 | 9 | 547 |
+| 30d | 2026-11-21 | 6 | 145 | 2 | 0 | 3 | 150 |
+| last60d | 2026-10-22 | 9 | 202 | 3 | 9 | 4 | 200 |
+| 90d | 2026-09-22 | 19 | 314 | 3 | 19 | 6 | 335 |
+| last180d | 2026-06-24 | 29 | 371 | 4 | 30 | 6 | 390 |
+| 360d | 2025-12-26 | 36 | 464 | 4 | 55 | 7 | 486 |
+| last720d | 2024-12-31 | 41 | 500 | 4 | 109 | 10 | 547 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:49:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:22:39Z._
