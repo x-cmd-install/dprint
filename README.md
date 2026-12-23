@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,171 · **Forks**: 126 · **Open issues**: 588 · **Contributors**: 79
+- **Stars**: 4,173 · **Forks**: 126 · **Open issues**: 588 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 168 · **Merged PRs**: 806 · **Open PRs**: 4 · **Closed issues**: 571 · **Open issues**: 17 · **Commits**: 1706
+- **Releases**: 168 · **Merged PRs**: 806 · **Open PRs**: 7 · **Closed issues**: 571 · **Open issues**: 17 · **Commits**: 1706
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 7 | 150 | 2 | 2 | 2 | 156 |
-| last60d | 2026-10-23 | 10 | 202 | 3 | 8 | 2 | 206 |
-| 90d | 2026-09-23 | 20 | 319 | 3 | 21 | 5 | 341 |
-| last180d | 2026-06-25 | 30 | 375 | 4 | 32 | 5 | 396 |
-| 360d | 2025-12-27 | 37 | 469 | 4 | 57 | 6 | 492 |
-| last720d | 2025-01-01 | 42 | 505 | 4 | 111 | 9 | 553 |
+| 30d | 2026-11-23 | 7 | 150 | 5 | 2 | 2 | 156 |
+| last60d | 2026-10-24 | 8 | 201 | 6 | 8 | 2 | 206 |
+| 90d | 2026-09-24 | 20 | 319 | 6 | 21 | 5 | 341 |
+| last180d | 2026-06-26 | 30 | 372 | 7 | 32 | 5 | 396 |
+| 360d | 2025-12-28 | 37 | 463 | 7 | 55 | 6 | 492 |
+| last720d | 2025-01-02 | 42 | 505 | 7 | 111 | 9 | 553 |
 
 ## Release assets
 
@@ -92,16 +92,6 @@ Lowest-scoring checks:
 | [packslip.sigstore.json](https://github.com/dprint/dprint/releases/download/0.67.2/packslip.sigstore.json) | 28.6 KiB | `other` |
 | [SHASUMS256.txt](https://github.com/dprint/dprint/releases/download/0.67.2/SHASUMS256.txt) | 2.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/dprint). **2** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.67.1` | ⚠️ outdated |
-| Homebrew | `0.67.2` | ✅ latest |
-| Nix unstable | `0.65.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dprint` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:36:17Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:58:02Z._

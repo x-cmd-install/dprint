@@ -48,22 +48,22 @@ x install dprint
 
 ## 流行度
 
-- **Star**: 4,171 · **Fork**: 126 · **开放 issue**: 588 · **贡献者**: 79
+- **Star**: 4,173 · **Fork**: 126 · **开放 issue**: 588 · **贡献者**: 79
 
 ## 累计统计
 
-- **发布数**: 168 · **已合并 PR**: 806 · **开放 PR**: 4 · **已关闭 issue**: 571 · **开放 issue**: 17 · **提交数**: 1706
+- **发布数**: 168 · **已合并 PR**: 806 · **开放 PR**: 7 · **已关闭 issue**: 571 · **开放 issue**: 17 · **提交数**: 1706
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 7 | 150 | 2 | 2 | 2 | 156 |
-| last60d | 2026-10-23 | 10 | 202 | 3 | 8 | 2 | 206 |
-| 90d | 2026-09-23 | 20 | 319 | 3 | 21 | 5 | 341 |
-| last180d | 2026-06-25 | 30 | 375 | 4 | 32 | 5 | 396 |
-| 360d | 2025-12-27 | 37 | 469 | 4 | 57 | 6 | 492 |
-| last720d | 2025-01-01 | 42 | 505 | 4 | 111 | 9 | 553 |
+| 30d | 2026-11-23 | 7 | 150 | 5 | 2 | 2 | 156 |
+| last60d | 2026-10-24 | 8 | 201 | 6 | 8 | 2 | 206 |
+| 90d | 2026-09-24 | 20 | 319 | 6 | 21 | 5 | 341 |
+| last180d | 2026-06-26 | 30 | 372 | 7 | 32 | 5 | 396 |
+| 360d | 2025-12-28 | 37 | 463 | 7 | 55 | 6 | 492 |
+| last720d | 2025-01-02 | 42 | 505 | 7 | 111 | 9 | 553 |
 
 ## Release 资产
 
@@ -92,16 +92,6 @@ x install dprint
 | [packslip.sigstore.json](https://github.com/dprint/dprint/releases/download/0.67.2/packslip.sigstore.json) | 28.6 KiB | `other` |
 | [SHASUMS256.txt](https://github.com/dprint/dprint/releases/download/0.67.2/SHASUMS256.txt) | 2.0 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dprint) 上共有 **17** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.67.1` | ⚠️ outdated |
-| Homebrew | `0.67.2` | ✅ latest |
-| Nix unstable | `0.65.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 dprint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dprint` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -111,4 +101,4 @@ dprint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:36:18Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:58:05Z._
