@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,174 · **Forks**: 126 · **Open issues**: 589 · **Contributors**: 79
+- **Stars**: 4,176 · **Forks**: 126 · **Open issues**: 589 · **Contributors**: 79
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 7 | 152 | 4 | 2 | 3 | 159 |
-| last60d | 2026-10-25 | 8 | 201 | 6 | 8 | 3 | 209 |
-| 90d | 2026-09-25 | 20 | 322 | 6 | 21 | 6 | 344 |
-| last180d | 2026-06-27 | 30 | 368 | 7 | 32 | 6 | 399 |
-| 360d | 2025-12-29 | 35 | 461 | 7 | 55 | 7 | 495 |
-| last720d | 2025-01-03 | 42 | 508 | 7 | 111 | 10 | 556 |
+| 30d | 2026-11-25 | 7 | 151 | 4 | 2 | 3 | 159 |
+| last60d | 2026-10-26 | 8 | 201 | 6 | 7 | 3 | 209 |
+| 90d | 2026-09-26 | 20 | 322 | 6 | 21 | 6 | 344 |
+| last180d | 2026-06-28 | 29 | 366 | 7 | 31 | 6 | 399 |
+| 360d | 2025-12-30 | 35 | 459 | 7 | 55 | 7 | 495 |
+| last720d | 2025-01-04 | 42 | 508 | 7 | 111 | 10 | 556 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:07:08Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:49:57Z._
