@@ -1,3 +1,36 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: dprint
+  binname: dprint
+  visiblename: dprint
+  version: 0.67.1
+  origversion: 0.67.1-1
+  status: outdated
+  summary: Pluggable and configurable code formatting platform
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: dprint
+  binname: dprint
+  visiblename: dprint
+  version: 0.67.1
+  origversion: 0.67.1-1
+  status: outdated
+  summary: Pluggable and configurable code formatting platform
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: dprint
+  binname: dprint
+  visiblename: dprint
+  version: 0.67.1
+  origversion: 0.67.1-1
+  status: outdated
+  summary: Pluggable and configurable code formatting platform
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: dprint
@@ -39,7 +72,7 @@
   srcname: devel/dprint
   binname: dprint
   visiblename: dprint
-  version: 0.66.1
+  version: 0.67.1
   origversion: null
   status: outdated
   summary: Pluggable and configurable code formatting platform written in Rust
@@ -50,39 +83,6 @@
     - MIT
   categories:
     - devel
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: dprint
-  binname: dprint
-  visiblename: dprint
-  version: 0.67.1
-  origversion: 0.67.1-1
-  status: outdated
-  summary: Pluggable and configurable code formatting platform
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: dprint
-  binname: dprint
-  visiblename: dprint
-  version: 0.67.1
-  origversion: 0.67.1-1
-  status: outdated
-  summary: Pluggable and configurable code formatting platform
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: dprint
-  binname: dprint
-  visiblename: dprint
-  version: 0.67.1
-  origversion: 0.67.1-1
-  status: outdated
-  summary: Pluggable and configurable code formatting platform
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: dprint
   visiblename: dprint
@@ -158,7 +158,7 @@
 - repo: nix_unstable
   srcname: dprint
   visiblename: dprint
-  version: 0.65.0
+  version: 0.67.1
   origversion: null
   status: outdated
   summary: Code formatting platform written in Rust
@@ -176,12 +176,15 @@
   status: newest
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q141620684
-  visiblename: dprint
-  version: 0.66.3
-  origversion: null
-  status: outdated
-  summary: pluggable and configurable code formatting platform
+- repo: vaur
+  srcname: dprint-git
+  binname: dprint-git
+  visiblename: dprint-git
+  version: 0.64.3.r42.gf64afe40
+  origversion: 0.64.3.r42.gf64afe40-1
+  status: rolling
+  summary: A pluggable and configurable code formatting platform written in Rust
+  maintainers:
+    - chocobo1@aur
   licenses:
-    - MIT License
+    - MIT
