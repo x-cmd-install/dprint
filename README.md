@@ -14,15 +14,15 @@ x install dprint
 
 ## Code insight
 
-Total: **120,743** lines of code across **269** files in the top 5 languages.
+Total: **120,928** lines of code across **269** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 111,160 | 5,965 | 9,901 | 215 |
-| TypeScript | 3,808 | 403 | 410 | 32 |
+| Rust | 111,167 | 5,969 | 9,902 | 215 |
+| TypeScript | 3,960 | 407 | 421 | 32 |
 | Sass | 1,529 | 54 | 70 | 2 |
 | JavaScript | 1,487 | 246 | 161 | 14 |
-| Tsx | 1,012 | 19 | 111 | 6 |
+| Tsx | 1,035 | 19 | 111 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.67.2` (2026-12-21)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 4,181 · **Forks**: 128 · **Open issues**: 589 · **Contributors**: 79
+- **Stars**: 4,181 · **Forks**: 129 · **Open issues**: 589 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 168 · **Merged PRs**: 814 · **Open PRs**: 10 · **Closed issues**: 572 · **Open issues**: 17 · **Commits**: 1714
+- **Releases**: 168 · **Merged PRs**: 818 · **Open PRs**: 10 · **Closed issues**: 573 · **Open issues**: 16 · **Commits**: 1718
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 103 | 8 | 3 | 2 | 102 |
-| last60d | 2026-11-02 | 8 | 192 | 9 | 5 | 2 | 199 |
-| 90d | 2026-10-03 | 18 | 292 | 9 | 20 | 5 | 310 |
-| last180d | 2026-07-05 | 28 | 370 | 10 | 29 | 5 | 404 |
-| 360d | 2026-01-06 | 35 | 460 | 10 | 55 | 6 | 499 |
-| last720d | 2025-01-11 | 42 | 513 | 10 | 112 | 9 | 561 |
+| 30d | 2026-12-03 | 5 | 102 | 8 | 3 | 2 | 106 |
+| last60d | 2026-11-03 | 8 | 193 | 9 | 5 | 2 | 203 |
+| 90d | 2026-10-04 | 16 | 294 | 9 | 21 | 4 | 314 |
+| last180d | 2026-07-06 | 28 | 374 | 10 | 30 | 4 | 408 |
+| 360d | 2026-01-07 | 35 | 464 | 10 | 56 | 5 | 503 |
+| last720d | 2025-01-12 | 42 | 517 | 10 | 113 | 8 | 565 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for dprint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:21Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:56:53Z._
